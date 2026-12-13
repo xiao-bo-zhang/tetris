@@ -7,7 +7,7 @@
 - **经典版** `index.html`：黑白灰古早掌机风格，单色液晶屏、实体按键质感。
 - **华丽彩色版** `colorful.html`：霓虹渐变方块、发光描边、消行粒子特效。
 
-两版棋盘都按比例居中并留边距，不占满全屏；手机竖屏与桌面浏览器均可直接打开游玩。
+两版棋盘都占满游戏区，方块可贴最左、最右和最下边；手机竖屏与桌面浏览器均可直接打开游玩。
 
 ## 玩法与操作
 
@@ -31,8 +31,8 @@
 
 `release/` 目录内：
 
-- `Tetris_1.2.apk`：经典版，包名 `com.xiaobo.tetris`，可覆盖升级旧版。
-- `Tetris_Colorful_1.0.apk`：彩色版，包名 `com.xiaobo.tetris.colorful`，可与经典版共存。
+- `Tetris_1.3.apk`：经典版，包名 `com.xiaobo.tetris`，可覆盖升级旧版。
+- `Tetris_Colorful_1.1.apk`：彩色版，包名 `com.xiaobo.tetris.colorful`，可与经典版共存。
 
 Android 8.0+（minSdk 26），全屏竖屏，离线运行。自签名安装包，首次安装可能需要在系统设置中允许「安装未知应用」。
 
